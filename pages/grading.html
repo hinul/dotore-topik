@@ -1,0 +1,32 @@
+<div class="page-view" id="page-grading">
+  <div class="page-header-actions"><div class="page-title-block" style="margin-bottom:0;"><h1 class="page-title">과제 관리</h1><p class="page-subtitle">학습자 과제를 등록하고 채점합니다.</p></div><button class="btn btn--primary" onclick="openModal('createAssignmentModal')"><i class="ri-add-line"></i> 과제 추가</button></div>
+  <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);">
+    <div class="stat-item"><div class="stat-item__label">전체 과제</div><div class="stat-item__value" style="color:var(--color-primary);">5</div></div>
+    <div class="stat-item"><div class="stat-item__label">채점 대기</div><div class="stat-item__value" style="color:var(--color-warning);">12</div></div>
+    <div class="stat-item"><div class="stat-item__label">채점 완료</div><div class="stat-item__value">38</div></div>
+    <div class="stat-item"><div class="stat-item__label">평균 점수</div><div class="stat-item__value" style="color:var(--color-success);">76.4</div></div>
+  </div>
+  <div class="card" style="margin-bottom:16px;">
+    <div class="card__header">
+      <div class="card__title"><i class="ri-draft-line"></i> 과제 목록</div>
+      <div class="card__actions">
+        <button class="tab-btn active" id="tabAssignList" onclick="switchAssignTab('list')">과제 목록</button>
+        <button class="tab-btn" id="tabAssignSub" onclick="switchAssignTab('sub')">제출 현황</button>
+      </div>
+    </div>
+  </div>
+  <div id="viewAssignList">
+    <div class="card"><div class="card__body card__body--flush"><table class="data-table"><thead><tr><th>과제명</th><th>주차</th><th>반</th><th>유형</th><th>마감일</th><th>진도율</th><th>상태</th><th></th></tr></thead><tbody>
+      <tr><td><strong>[54주] 설화 소재 글쓰기 및 견해표현 작문</strong></td><td><span class="tag tag--purple">54주 작문</span></td><td>C반</td><td><span class="tag tag--purple">AI 첨삭 + 수동 채점</span></td><td>2026.07.10</td><td><div style="display:flex;align-items:center;gap:8px;"><div class="progress-bar" style="width:60px;"><div class="progress-bar__fill" style="width:85%;background:var(--color-success);"></div></div><span style="font-size:12px;">85%</span></div></td><td><span class="tag tag--green">진행</span></td><td><div class="table-actions"><button class="btn btn--sm btn--icon"><i class="ri-edit-line"></i></button></div></td></tr>
+      <tr><td><strong>[53주] 한국어 문화 이해 논설문</strong></td><td><span class="tag tag--blue">53주 작문</span></td><td>A반</td><td><span class="tag tag--blue">AI 자동 첨삭</span></td><td>2026.07.09</td><td><div style="display:flex;align-items:center;gap:8px;"><div class="progress-bar" style="width:60px;"><div class="progress-bar__fill" style="width:100%;background:var(--color-success);"></div></div><span style="font-size:12px;">100%</span></div></td><td><span class="tag tag--gray">완료</span></td><td><div class="table-actions"><button class="btn btn--sm btn--icon"><i class="ri-eye-line"></i></button></div></td></tr>
+      <tr><td><strong>[51주] 빈칸 채우기 작문</strong></td><td><span class="tag tag--cyan">51주 단답</span></td><td>B반</td><td><span class="tag tag--blue">AI 자동 첨삭</span></td><td>2026.07.12</td><td><div style="display:flex;align-items:center;gap:8px;"><div class="progress-bar" style="width:60px;"><div class="progress-bar__fill" style="width:42%;background:var(--color-warning);"></div></div><span style="font-size:12px;">42%</span></div></td><td><span class="tag tag--green">진행</span></td><td><div class="table-actions"><button class="btn btn--sm btn--icon"><i class="ri-edit-line"></i></button></div></td></tr>
+    </tbody></table></div></div>
+  </div>
+  <div id="viewAssignSub" style="display:none;">
+    <div class="card"><div class="card__body card__body--flush"><table class="data-table"><thead><tr><th>학생명</th><th>과제</th><th>반</th><th>제출일</th><th>채점 상태</th><th></th></tr></thead><tbody>
+      <tr><td><strong>김서연</strong></td><td>[자기글] 자기소개서 작성</td><td><span class="tag tag--orange">C반</span></td><td>2026.07.08</td><td><span class="tag tag--warning"><i class="ri-time-line"></i> AI 첨삭 완료 (수동 대기)</span></td><td><button class="btn btn--sm btn--primary" onclick="openModal('assignmentReviewModal')"><i class="ri-edit-line"></i> 채점하기</button></td></tr>
+      <tr><td><strong>박민준</strong></td><td>[기본 과제] 한국어 쓰기 연습</td><td><span class="tag tag--orange">A반</span></td><td>2026.07.09</td><td><span class="tag tag--blue"><i class="ri-robot-line"></i> AI 자동 첨삭 완료</span></td><td><button class="btn btn--sm"><i class="ri-eye-line"></i> 보기</button></td></tr>
+      <tr><td><strong>이수현</strong></td><td>[기본 과제] 한국어 쓰기 연습</td><td><span class="tag tag--orange">B반</span></td><td>2026.07.12</td><td><span class="tag tag--blue"><i class="ri-robot-line"></i> AI 자동 첨삭 완료</span></td><td><button class="btn btn--sm"><i class="ri-eye-line"></i> 보기</button></td></tr>
+    </tbody></table></div></div>
+  </div>
+</div>

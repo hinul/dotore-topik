@@ -1,0 +1,32 @@
+<div class="page-view" id="page-exam-schedule">
+  <div class="page-header-actions"><div class="page-title-block" style="margin-bottom:0;"><h1 class="page-title">시험 일정</h1><p class="page-subtitle">시험 일정을 등록하고 관리합니다.</p></div><button class="btn btn--primary" onclick="openModal('examModal')"><i class="ri-add-line"></i> 시험 추가</button></div>
+  <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);">
+    <div class="stat-item"><div class="stat-item__label">예정 시험</div><div class="stat-item__value" style="color:var(--color-primary);">4</div></div>
+    <div class="stat-item"><div class="stat-item__label">등록 인원</div><div class="stat-item__value">423</div></div>
+    <div class="stat-item"><div class="stat-item__label">완료 시험</div><div class="stat-item__value">12</div></div>
+    <div class="stat-item"><div class="stat-item__label">평균 점수</div><div class="stat-item__value" style="color:var(--color-success);">73.2</div></div>
+  </div>
+  <div class="card" style="margin-bottom:16px;">
+    <div class="card__header">
+      <div class="card__title"><i class="ri-calendar-check-line"></i> 시험 일정 목록</div>
+      <div class="card__actions">
+        <button class="tab-btn active" id="tabExamList" onclick="switchExamTab('list')">목록</button>
+        <button class="tab-btn" id="tabExamCalendar" onclick="switchExamTab('calendar')">캘린더</button>
+      </div>
+    </div>
+  </div>
+  <div id="viewExamList">
+    <div class="card"><div class="card__body card__body--flush"><table class="data-table"><thead><tr><th>시험명</th><th>유형</th><th>일시</th><th>등록</th><th>장소</th><th>상태</th><th></th></tr></thead><tbody>
+      <tr><td><strong>제94회 TOPIK II 정기시험</strong></td><td><span class="tag tag--blue">TOPIK II</span></td><td>2026.07.20 14:00</td><td>138명</td><td>본관 301호</td><td><span class="tag tag--green">완료</span></td><td><div class="table-actions"><button class="btn btn--sm btn--icon"><i class="ri-eye-line"></i></button><button class="btn btn--sm btn--icon"><i class="ri-edit-line"></i></button></div></td></tr>
+      <tr><td><strong>제95회 TOPIK II 예비시험</strong></td><td><span class="tag tag--blue">TOPIK II</span></td><td>2026.08.10 09:00</td><td>423명</td><td>광복관</td><td><span class="tag tag--orange">진행중</span></td><td><div class="table-actions"><button class="btn btn--sm btn--icon"><i class="ri-eye-line"></i></button><button class="btn btn--sm btn--icon"><i class="ri-edit-line"></i></button></div></td></tr>
+      <tr><td><strong>반별 종합 모의시험</strong></td><td><span class="tag tag--purple">자체</span></td><td>2026.08.25 10:00</td><td>56명</td><td>어학관 201호</td><td><span class="tag tag--gray">예정</span></td><td><div class="table-actions"><button class="btn btn--sm btn--icon"><i class="ri-eye-line"></i></button><button class="btn btn--sm btn--icon"><i class="ri-edit-line"></i></button></div></td></tr>
+      <tr><td><strong>제95회 TOPIK I 예비시험</strong></td><td><span class="tag tag--cyan">TOPIK I</span></td><td>2026.09.14 09:00</td><td>-</td><td>미정</td><td><span class="tag tag--gray">예정</span></td><td><div class="table-actions"><button class="btn btn--sm btn--icon"><i class="ri-eye-line"></i></button><button class="btn btn--sm btn--icon"><i class="ri-edit-line"></i></button></div></td></tr>
+    </tbody></table></div></div>
+  </div>
+  <div id="viewExamCalendar" style="display:none;">
+    <div class="card"><div class="card__body" style="min-height:300px;display:flex;align-items:center;justify-content:center;color:var(--color-text-muted);"><i class="ri-calendar-2-line" style="font-size:48px;margin-right:16px;"></i>캘린더 뷰</div></div>
+  </div>
+</div>
+
+<!-- ========================================== -->
+<!-- PAGE: Grading -->
